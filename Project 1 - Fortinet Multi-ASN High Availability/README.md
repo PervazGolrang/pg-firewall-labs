@@ -1,3 +1,5 @@
+**Originally created: Oct 16, 2025**
+
 # Project 5 - Fortinet BGP/OSPF Multi-ASN HA Lab Environment
 
 This repisitory features a multi-ASN topology built in CML 2.9.0, focusing on Fortinet **FortiOS 7.2.0** for edge security, HA clustering, and routing with OSPF and BGP.
@@ -18,7 +20,7 @@ Syslog, DNSMASQ and RADIUS are here as non-usable services. They are meant to fi
 ---
 
 ## Network Topology
-![Network Topology](topology/project5_multi_asn_topology.png)
+![Network Topology](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/topology/project5_multi_asn_topology.png)
 
 ---
 
@@ -65,7 +67,7 @@ Syslog, DNSMASQ and RADIUS are here as non-usable services. They are meant to fi
 | vCPU        | 4 vCPUs                           | 1 per FortiGate, 1 per FRR/PE, shared for others                      |
 | Platform    | CML 2.9.0                         | Requires FortiOS 7.2.0, FRR 10.x, IOSv 15.9                           |
 
-Refer to [notes.md](/notes.md) to tune and enable KSM on CML. It would take up to 15 minutes to fully complete the memory de-duplication.
+Refer to [notes.md](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/notes.md) to tune and enable KSM on CML. It would take up to 15 minutes to fully complete the memory de-duplication.
 
 ---
 
@@ -90,4 +92,4 @@ Full documentation in the `/steps/` directory.
 
 ## Notes
 
-This lab builds on from experience and knowledge from my previous labs **Project 1** to **Project 4**, where **Project 5** focuses more on Fortinet **security orchestration** rather than on pure routing. This project was built to demonstrate my CCNP ENT, Cisco SCOR, and Fortinet FCP/FCSS Network Security knowledge in a practical, production-like environment. CML-2.9.0 is limited, e.g. no real WAN variance, so the mean focus is on configurations over performance testing. See [`notes.md`](notes.md) for implementation challenges, and troubleshooting.
+This lab builds on from experience and knowledge from my previous labs **Project 1** to **Project 4**, where **Project 5** focuses more on Fortinet **security orchestration** rather than on pure routing. This project was built to demonstrate my CCNP ENT, Cisco SCOR, and Fortinet FCP/FCSS Network Security knowledge in a practical, production-like environment. CML-2.9.0 is limited, e.g. no real WAN variance, so the mean focus is on configurations over performance testing. See [`notes.md`](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/notes.md) for implementation challenges, and troubleshooting.

@@ -136,7 +136,7 @@ get system interface physical port2
 get system interface physical port3
 ```
 
-[Step03 - Get interface information on Ports 1-3](/images/step03_get_int_physic_1-3.png)
+[Step03 - Get interface information on Ports 1-3](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step03_get_int_physic_1-3.png)
 
 ### Hub Firewalls
 
@@ -145,4 +145,4 @@ get system interface physical port3
 execute ping 10.100.254.2
 ```
 
-[Step03 - Ping from FGT-HUB1 to R2-H](/images/step03_ping_r2-h_from_hub1.png)
+[Step03 - Ping from FGT-HUB1 to R2-H](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step03_ping_r2-h_from_hub1.png)

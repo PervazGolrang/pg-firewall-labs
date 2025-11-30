@@ -167,7 +167,7 @@ Testing connectivity to Gateway:
 execute ping 192.168.40.1
 ```
 
-[Step01 - Execute Ping to Gateway](/images/step01_execute_ping_verf.png)
+[Step01 - Execute Ping to Gateway](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step01_execute_ping_verf.png)
 
 **GUI Access:**
 - FGT-A: `http://192.168.40.221`

@@ -1,3 +1,5 @@
+**Originally created: Nov 30, 2025**
+
 # Project 6 - Check Point R82 Enterprise Security Architecture
 
 This repository features a multi-ASN and multi-site VPN topology built in CML 2.9.0, focusing on Check Point **R82** and **R81.20**. Demonstrating ClusterXL HA, centralized management with SMS and SmartConsole, Zero Trust segmentation, and roting with OSPF and BGP.
@@ -24,7 +26,6 @@ This lab simulates a multi-site enterprise security infrastructure, using Check 
 ![Network Topology](topology/project6_checkpoint-r82-ent-topology.png)
 [Network Topology with IP Schema](topology/project6_checkpoint-r82-ent-topology_w-IP_Schema.png)
 
-
 ---
 
 ## Network Device images
@@ -46,7 +47,7 @@ This lab simulates a multi-site enterprise security infrastructure, using Check 
 | Platform   | CML 2.9.0                   | Check Point R82 & R81.20 Gaia, Tacacs+, vIOS 15.9  |
 | License    | 15-day eval (full features) | After 15 days: limited but usable for lab          |
 
-Refer to [notes.md](/notes.md) to tune and enable KSM on CML. It would take up to 15 minutes for a full memory de-duplication.
+Refer to [notes.md](/Project%202%20-%20CheckPoint%20R82%20Enterprise/notes.md) to tune and enable KSM on CML. It would take up to 15 minutes for a full memory de-duplication.
 
 ---
 

@@ -35,7 +35,7 @@ router bgp 2000
 end
 ```
 
-Adding OSPF here compared to [Step04](/steps/04_OSPF_Configuration.md), as it would now have both OSPF and BGP.
+Adding OSPF here compared to [Step04](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/steps/04_OSPF_Configuration.md), as it would now have both OSPF and BGP.
 
 ```bash
 router ospf
@@ -341,4 +341,4 @@ end
 show bgp neighbors 192.168.0.2 routes
 ```
 
-[Ste05 - BGP Summary of PE1](/images/step05_pe1_bgp_sum.png)
+[Step05 - BGP Summary of PE1](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step05_pe1_bgp_sum.png)

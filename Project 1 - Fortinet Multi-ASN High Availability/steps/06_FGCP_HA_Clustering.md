@@ -70,4 +70,4 @@ end
 get system ha status
 ```
 
-[Step06 - System HA Status](/images/step06_system_ha_status.png)
+[Step06 - System HA Status](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step06_system_ha_status.png)

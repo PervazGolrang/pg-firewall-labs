@@ -57,7 +57,7 @@ The IPS setup profile is used to **block** severe thears that Fortinet has class
 - Severity: **Critical**, **High**
 - Action: **Block**
 
-[Step08 - IPS configuration](/images/step08_FGT-A_IPS.png)
+[Step08 - IPS configuration](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_FGT-A_IPS.png)
 
 ### FGT-A - Antivirus Profile
 
@@ -69,7 +69,7 @@ The AntiVirus profile is set for port 80 and 20/21, to protect against malware f
 - Scanning: **HTTP**, **FTP**
 - Action: **Block**
 
-[Step08 - AntiVirus configuration](/images/step08_FGT-A_AV.png)
+[Step08 - AntiVirus configuration](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_FGT-A_AV.png)
 
 ### FGT-A - Web Filter Profile
 
@@ -82,7 +82,7 @@ The WebFilter profile will manage the internet content access, I chose the two f
 - Category **Gambling** -> Set action: **Block**
 - Category **Pornography** -> Set action: **Allow**
 
-[Step08 - WebFilter configuration](/images/step08_FGT-A_WF.png)
+[Step08 - WebFilter configuration](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_FGT-A_WF.png)
 
 
 ### FGT-A - Create Application Control Profile
@@ -96,20 +96,11 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - Application: **P2P**
 - Action: **Block**
 
-[Step08 - Application Control configuration](/images/step08_Application_control.png)
+[Step08 - Application Control configuration](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_Application_control.png)
 
 **I'm not copy-pasting it, but repeat the same UTM profiles on FGT-B and FGT-HUB.**
 
 ---
-
-
-
-
-
-
-
-
-
 
 ## Firewall Policies
 
@@ -136,7 +127,7 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - **Web Filter:** `WebFilter-Internet`
 - **Application Control:** `AppControl-Internet`
 
-[Step08 - Policy 1: LAN to Internet](/images/step08_policy1.png)
+[Step08 - Policy 1: LAN to Internet](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_policy1.png)
 
 ---
 
@@ -157,7 +148,7 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - **Web Filter:** `WebFilter-Internet`
 - **Application Control:** `AppControl-Internet`
 
-[Step08 - Policy 2: LAN to Internet](/images/step08_policy2.png)
+[Step08 - Policy 2: LAN to Internet](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_policy2.png)
 
 ---
 
@@ -173,7 +164,7 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - **NAT:** **OFF**
 - **Security Profiles:** **None** (trusted by the VPN traffic)
 
-[Step08 - Policy 3: LAN to Hub](/images/step08_policy3.png)
+[Step08 - Policy 3: LAN to Hub](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_policy3.png)
 
 ---
 
@@ -189,7 +180,7 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - **NAT:** **OFF**
 - **Security Profiles:** **None**
 
-[Step08 - Policy 4: LAN to Hub](/images/step08_policy4.png)
+[Step08 - Policy 4: LAN to Hub](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_policy4.png)
 
 ---
 
@@ -205,7 +196,7 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - **NAT:** **OFF**
 - **Security Profiles:** **OFF**
 
-[Step08 - Policy 5: LAN to Branch B | Primary](/images/step08_policy5.png)
+[Step08 - Policy 5: LAN to Branch B | Primary](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_policy5.png)
 
 ---
 
@@ -221,7 +212,7 @@ The Application Control Profile will block peer-to-peer (P2P) application traffi
 - **NAT:** **OFF**
 - **Security Profiles:** **OFF**
 
-[Step08 - Policy 6: LAN to Branch B | Backup](/images/step08_policy6.png)
+[Step08 - Policy 6: LAN to Branch B | Backup](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step08_policy6.png)
 
 ---
 
@@ -295,7 +286,7 @@ The Firwall policies follow similarly to the images from FGT-A, with differences
 
 At the creation of Policy 3, I was met with a Firewal Policy limit, as it exceeded the evaluation for FortiOS 7.2.0.
 
-[Step08 - Evaluation mode limitation](/images/Step08_a_painful_existence_for_labbing.png)
+![Step08 - Evaluation mode limitation](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/Step08_a_painful_existence_for_labbing.png)
 
 The following policies would still follow what would of been, if I could have more policies. 
 

@@ -4,7 +4,7 @@ This step configures the service provider bakcone (PE1, PE2) and the internal hu
 
 ---
 
-Some deamons are not enabled by default, I've mentioned that in [notes.md](/notes.md).
+Some deamons are not enabled by default, I've mentioned that in [notes.md](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/notes.md).
 
 ## PE1 (Service Provider Edge - 1)
 ```bash

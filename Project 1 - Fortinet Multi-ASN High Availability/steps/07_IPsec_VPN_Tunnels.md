@@ -69,7 +69,7 @@ config system interface
 end
 ```
 
-[Step07 - FGT-A VPN Wizard Configuration](/images/step07_fgt-a_vpn_wiz.png)
+[Step07 - FGT-A VPN Wizard Configuration](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step07_fgt-a_vpn_wiz.png)
 
 ---
 
@@ -283,4 +283,4 @@ end
 get vpn ipsec tunnel summary 
 ```
 
-[Step07 - IPsec tunnel summary](/images/step07_ipsec_tunnel_sum.png)
+[Step07 - IPsec tunnel summary](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step07_ipsec_tunnel_sum.png)

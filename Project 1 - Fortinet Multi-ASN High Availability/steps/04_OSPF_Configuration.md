@@ -207,11 +207,11 @@ end
 show ip ospf neighbor
 ```
 
-[Step04 - R1-A OSPF confirmation](/images/step04_r1_show_ospf_neigh.png)
+[Step04 - R1-A OSPF confirmation](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step04_r1_show_ospf_neigh.png)
 
 **From FGT-A and FGT-B:**
 ```bash
 get router info ospf neighbor
 ```
 
-[Step04 - Branch-FW neighbourship confirmaton](/images/step04_fgt-a-b_ospf_neigh.png)
+[Step04 - Branch-FW neighbourship confirmaton](/Project%201%20-%20Fortinet%20Multi-ASN%20High%20Availability/images/step04_r1_show_ospf_neigh.png)
